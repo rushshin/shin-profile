@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base lang="en" title="Privacy Policy · Family Library | Shin Lin" description="Privacy policy of Family Library, a private family app">
+  <main style="max-width:72ch;margin:0 auto;padding:64px 16px;position:relative;z-index:1;line-height:1.7">
+    <p style="font-family:var(--mono);color:var(--accent);margin:0">Last updated: 2026-12-09</p>
+    <h1 style="margin:8px 0 24px">Family Library — Privacy Policy</h1>
+    <p>Family Library is a private reading app for the owner of this site and invited family members. It is not open to the public.</p>
+    <h2>Data the app uses</h2>
+    <ul>
+      <li>Sign-in identity: your email address, from Google sign-in or an email code, through Cloudflare Access.</li>
+      <li>Login records: sign-in time, country, IP address and device type. The app keeps them for 365 days, then keeps only monthly counts.</li>
+      <li>Reading progress: your position in each book.</li>
+      <li>Google Drive: the app uses the <code>drive.file</code> scope. It can access only the files and folders that it created in the owner's Drive. It cannot see other files.</li>
+    </ul>
+    <h2>How the app uses the data</h2>
+    <p>The app uses this data only to let invited users sign in, read books and continue reading. The app does not sell, share or transfer the data to third parties. The app does not use the data for advertising.</p>
+    <p>Use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <h2>Storage</h2>
+    <p>Data is stored in Cloudflare D1 and in the owner's Google Drive. Access is limited to invited users.</p>
+    <h2>Removal</h2>
+    <p>To remove your account and records, ask the site owner. Use the support email on the Google consent screen.</p>
+    <p><a href="/">← Home</a></p>
+  </main>
+</Base>
